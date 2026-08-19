@@ -144,58 +144,10 @@ Open To        : Internship | Freelance | Open Source | Full-Time Opportunities
 
 </div>
 
----
 
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=VINITPANCHAL777&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VINITPANCHAL777&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br><br>
-
-<img src="https://streak-stats.demolab.com?user=VINITPANCHAL777&theme=tokyonight&hide_border=true"/>
-
-</div>
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=VINITPANCHAL777&theme=github_dark"/>
-
-<br>
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=VINITPANCHAL777&theme=github_dark"/>
 
 ---
 
-# 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=VINITPANCHAL777&theme=tokyo-night&hide_border=true"/>
-
-</div>
-
----
-
-# 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/VINITPANCHAL777/VINITPANCHAL777/output/github-contribution-grid-snake-dark.svg">
-
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/VINITPANCHAL777/VINITPANCHAL777/output/github-contribution-grid-snake.svg">
-
-  <img alt="GitHub Contribution Snake"
-       src="https://raw.githubusercontent.com/VINITPANCHAL777/VINITPANCHAL777/output/github-contribution-grid-snake.svg">
-</picture>
-
-</div>
-
----
 
 # 🏆 GitHub Achievements
 
