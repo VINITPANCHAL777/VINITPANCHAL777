@@ -260,16 +260,6 @@ Rajasthan Technical University
 
 ---
 
-# 🎯 2026 Goals
-
-- ✅ Contribute to Open Source
-- ✅ Build AI Products
-- ✅ Master Backend Development
-- ✅ Solve 500+ DSA Problems
-- ✅ Earn More GitHub Achievements
-- ✅ Crack a Product-Based Company
-
----
 
 # 💡 Quote I Believe In
 
@@ -279,20 +269,6 @@ Rajasthan Technical University
 
 </div>
 
----
-
-# 🧠 Skills Demonstrated
-
-- ✅ Problem Solving
-- ✅ Object-Oriented Programming
-- ✅ Data Structures & Algorithms
-- ✅ REST API Integration
-- ✅ Artificial Intelligence
-- ✅ Data Analytics
-- ✅ Machine Learning Fundamentals
-- ✅ Team Collaboration
-- ✅ Critical Thinking
-- ✅ Communication Skills
 
 ---
 
